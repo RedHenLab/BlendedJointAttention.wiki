@@ -6,9 +6,9 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 
 * [Idea](https://github.com/RedHenLab/BlendedJointAttention/wiki#idea)
 * [Algorithms](https://github.com/RedHenLab/BlendedJointAttention/wiki#algorithms)
-* [Overview](https://github.com/RedHenLab/BlendedJointAttention/wiki!#overview)
-* [Dependencies](https://github.com/RedHenLab/BlendedJointAttention/wiki!#dependencies)
-* [Explanation of code usage and integration](https://github.com/RedHenLab/BlendedJointAttention/wiki!#explanation-of-code-usage-and-integration)
+* [Overview](https://github.com/RedHenLab/BlendedJointAttention/wiki#overview)
+* [Dependencies](https://github.com/RedHenLab/BlendedJointAttention/wiki#dependencies)
+* [Explanation of code usage and integration](https://github.com/RedHenLab/BlendedJointAttention/wiki#explanation-of-code-usage-and-integration)
 
 ### Idea
 
